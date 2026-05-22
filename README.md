@@ -91,6 +91,12 @@ npm run dev
 
 ---
 
+# 🌐 Live Demo
+
+[Live Demo](https://react-stopwatch-timer-five.vercel.app/)
+
+---
+
 # 📸 Screenshots
 
 ![Main App](./screenshots/app.png)
