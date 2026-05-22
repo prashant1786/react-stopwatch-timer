@@ -1,16 +1,112 @@
-# React + Vite
+# ⏱️ React Stopwatch & Timer App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern Stopwatch and Timer application built using React and Tailwind CSS.
 
-Currently, two official plugins are available:
+This project focuses on:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- State management
+- Time handling
+- User interactions
+- Clean component structure
+- Responsive UI design
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+# 🚀 Features
 
-## Expanding the ESLint configuration
+## Stopwatch
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Start stopwatch
+- Pause stopwatch
+- Reset stopwatch
+- Millisecond tracking
+
+## Timer
+
+- Custom time input
+- Start countdown
+- Pause countdown
+- Reset timer
+
+## UI & UX
+
+- Responsive design
+- Clean modern interface
+- Mobile-friendly layout
+- Smooth button interactions
+
+---
+
+# 🛠️ Tech Stack
+
+- React
+- Vite
+- Tailwind CSS
+- JavaScript
+
+---
+
+# 📁 Project Structure
+
+```txt
+src/
+ ├── components/
+ │    ├── Stopwatch.jsx
+ │    ├── Timer.jsx
+ │
+ ├── utils/
+ │    ├── formatTime.js
+ │
+ ├── App.jsx
+ ├── main.jsx
+```
+
+---
+
+# ⚙️ Installation & Setup
+
+Clone the repository:
+
+```bash
+git clone https://github.com/prashant1786/react-stopwatch-timer
+```
+
+Move into the project folder:
+
+```bash
+cd react-stopwatch-timer
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run development server:
+
+```bash
+npm run dev
+```
+
+---
+
+# 📸 Screenshots
+
+![Main App](./screenshots/app.png)
+
+---
+
+# 📌 Future Improvements
+
+- Dark mode
+- Alarm sound
+- Lap functionality
+- Circular progress animation
+- LocalStorage persistence
+
+---
+
+# 👨‍💻 Author
+
+Prashant Suthar
